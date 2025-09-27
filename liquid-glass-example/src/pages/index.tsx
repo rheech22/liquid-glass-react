@@ -1,4 +1,5 @@
 import { Geist } from "next/font/google";
+import Image from "next/image";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -29,13 +30,20 @@ export default function Home() {
           </RealContent>
         </LiquidGlassWrapper>
       </div>
-      <div className="grid grid-cols-3 gap-4 w-full max-w-2xl absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+      <div className="grid grid-cols-2 gap-4 w-full max-w-4xl absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
         <LiquidGlassWrapper>
           <RealContent>
-            <h1 className="text-4xl font-bold text-neutral-400">
+            <Image
+              src="/nodes.png"
+              alt="blog-1"
+              className="rounded-t-3xl"
+              width={1024}
+              height={576}
+            />
+            <h1 className="text-4xl font-bold text-neutral-400 px-3">
               Liquid glass
             </h1>
-            <p className="text-lg text-neutral-100">
+            <p className="text-lg text-neutral-100 p-3">
               This effect uses an SVG filter to distort the background, creating
               a liquid-like appearance. It works best with a detailed image
               background.
@@ -44,10 +52,17 @@ export default function Home() {
         </LiquidGlassWrapper>
         <LiquidGlassWrapper>
           <RealContent>
-            <h1 className="text-4xl font-bold text-neutral-400">
+            <Image
+              src="/tree.png"
+              alt="blog-1"
+              className="rounded-t-3xl"
+              width={1024}
+              height={576}
+            />
+            <h1 className="text-4xl font-bold text-neutral-800 px-3">
               Liquid glass
             </h1>
-            <p className="text-lg text-neutral-100">
+            <p className="text-lg text-neutral-900 p-3">
               This effect uses an SVG filter to distort the background, creating
               a liquid-like appearance. It works best with a detailed image
               background.
@@ -56,10 +71,17 @@ export default function Home() {
         </LiquidGlassWrapper>
         <LiquidGlassWrapper>
           <RealContent>
-            <h1 className="text-4xl font-bold text-neutral-400">
+            <Image
+              src="/nodes2.png"
+              alt="blog-1"
+              className="rounded-t-3xl"
+              width={1024}
+              height={576}
+            />
+            <h1 className="text-4xl font-bold text-neutral-400 px-3">
               Liquid glass
             </h1>
-            <p className="text-lg text-neutral-100">
+            <p className="text-lg text-neutral-100 p-3">
               This effect uses an SVG filter to distort the background, creating
               a liquid-like appearance. It works best with a detailed image
               background.
@@ -68,10 +90,17 @@ export default function Home() {
         </LiquidGlassWrapper>
         <LiquidGlassWrapper>
           <RealContent>
-            <h1 className="text-4xl font-bold text-neutral-800">
+            <Image
+              src="/nodes.png"
+              alt="blog-1"
+              className="rounded-t-3xl"
+              width={1024}
+              height={576}
+            />
+            <h1 className="text-4xl font-bold text-neutral-400 px-3">
               Liquid glass
             </h1>
-            <p className="text-lg text-neutral-900">
+            <p className="text-lg text-neutral-100 p-3">
               This effect uses an SVG filter to distort the background, creating
               a liquid-like appearance. It works best with a detailed image
               background.
@@ -80,10 +109,17 @@ export default function Home() {
         </LiquidGlassWrapper>
         <LiquidGlassWrapper>
           <RealContent>
-            <h1 className="text-4xl font-bold text-neutral-800">
+            <Image
+              src="/tree.png"
+              alt="blog-1"
+              className="rounded-t-3xl"
+              width={1024}
+              height={576}
+            />
+            <h1 className="text-4xl font-bold text-neutral-800 px-3">
               Liquid glass
             </h1>
-            <p className="text-lg text-neutral-900">
+            <p className="text-lg text-neutral-900 p-3">
               This effect uses an SVG filter to distort the background, creating
               a liquid-like appearance. It works best with a detailed image
               background.
@@ -187,7 +223,7 @@ const LiquidGlassContent = ({ children }: { children: React.ReactNode }) => {
 
 const RealContent = ({ children }: { children: React.ReactNode }) => {
   return (
-    <div className="flex flex-col items-start justify-center gap-4 p-4 rounded-3xl">
+    <div className="flex flex-col items-start justify-center gap-4 rounded-3xl">
       {children}
     </div>
   );
